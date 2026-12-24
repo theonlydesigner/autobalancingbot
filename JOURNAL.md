@@ -1,0 +1,4 @@
+## Entry 1: December 24
+I start off my project preety strong with this entry mainly being research. i figured out the parts i'll need. so i had to decide b/w a self balancing bot or a differential drive bot. i chose the latter because that gives me a lot of room to add and test more components. i went on to google and looked up a few such bots, i even went to amazon to take a look at the diy pre made kits. i figured out how i'd built my chasis in cad. for components i'll need two geared dc motors with 2 wheels of 65mm, i'll use an arduino uno for mcu, 1298N bridge motor driver(since i'll need one to control the wheels at different speeds), a switch and a battery ofc which i plan to keep around 7.4V. the list i made on my notepad is uploaded as an image.
+![list](images/list.png)
+**total time spent: 1.5 hours**
